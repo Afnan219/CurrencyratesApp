@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.CurrencyRates" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Main app colors -->
+        <item name="colorPrimary">@color/app_red</item>
+        <item name="colorPrimaryVariant">@color/app_black</item>
+        <item name="colorOnPrimary">@color/app_white</item>
+
+        <!-- Backgrounds -->
+        <item name="android:colorBackground">@color/app_black</item>
+
+        <!-- Text colors -->
+        <item name="android:textColor">@color/app_white</item>
+
+        <!-- Button style -->
+        <item name="materialButtonStyle">@style/AppButtonStyle</item>
+
+        <!-- EditText style -->
+        <item name="textInputStyle">@style/AppTextInputStyle</item>
+    </style>
+
+    <!-- Red Button -->
+    <style name="AppButtonStyle" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/app_red</item>
+        <item name="android:textColor">@color/app_white</item>
+    </style>
+
+    <!-- White EditText -->
+    <style name="AppTextInputStyle" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="android:background">@color/app_white</item>
+    </style>
+
+</resources>

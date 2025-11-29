@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/app_black">
+
+
+    <TextView
+        android:id="@+id/txtTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Currency Rates (Base: USD)"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/app_white"
+        android:gravity="center"
+        android:paddingBottom="8dp" />
+
+
+    <TextView
+        android:id="@+id/txtStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Loading rates..."
+        android:textSize="14sp"
+        android:textColor="@color/app_white"
+        android:paddingBottom="8dp" />
+
+
+    <EditText
+        android:id="@+id/etFilter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter currency code or name (e.g. EUR or Euro)"
+        android:inputType="text"
+        android:padding="8dp"
+        android:background="@color/app_white"
+        android:textColor="@color/app_black"
+        android:textColorHint="@color/app_black" />
+
+
+    <Button
+        android:id="@+id/btnFilter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Filter"
+        android:layout_marginTop="8dp"
+        android:textColor="@color/app_white"
+        android:backgroundTint="@color/app_red" />
+
+
+    <ListView
+        android:id="@+id/listViewRates"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/app_black"
+        android:divider="@android:color/darker_gray"
+        android:dividerHeight="1dp" />
+
+
+    <TextView
+        android:id="@+id/txtFooter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Created by Md Afnan Alvee Joy"
+        android:textSize="12sp"
+        android:textColor="@color/app_white"
+        android:gravity="center"
+        android:paddingTop="8dp"
+        android:paddingBottom="4dp" />
+
+</LinearLayout>

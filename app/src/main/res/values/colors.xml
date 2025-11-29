@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_red">#D50000</color>         <!-- Deep rich red -->
+    <color name="app_black">#000000</color>       <!-- Pure black -->
+    <color name="app_white">#FFFFFF</color>       <!-- Pure white -->
+    <color name="app_grey">#333333</color>        <!-- Dark grey for backgrounds -->
+    <color name="app_light_grey">#EEEEEE</color>  <!-- Light grey for text fields -->
+</resources>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">CurrencyratesApp</string>
+    <string name="created_by_md_afnan_alvee_joy">Created by Md Afnan Alvee Joy</string>
+    <string name="filter">Filter</string>
+    <string name="enter_currency_code_or_name_e_g_eur_or_euro">Enter currency code or name (e.g. EUR or Euro)</string>
+    <string name="currency_rates_base_usd">Currency Rates (Base: USD)</string>
+    <string name="loading_rates">Loading rates...</string>
+</resources>
